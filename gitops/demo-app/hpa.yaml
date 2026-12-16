@@ -16,7 +16,7 @@ spec:
           name: prometheus.googleapis.com|http_requests_total|counter
         target:
           type: AverageValue
-          averageValue: "20"
+          averageValue: "10"
   behavior:
     scaleUp:
       stabilizationWindowSeconds: 0
@@ -25,7 +25,7 @@ spec:
           value: 100
           periodSeconds: 30
     scaleDown:
-      stabilizationWindowSeconds: 120
+      stabilizationWindowSeconds: 0
       policies:
         - type: Pods
           value: 2
