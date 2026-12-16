@@ -25,7 +25,7 @@ spec:
             - name: PODINFO_UI_MESSAGE
               value: "Bonjour depuis le cluster de etura"
             - name: PODINFO_UI_COLOR
-              value: "#34577c"
+              value: "#805ad5"
           readinessProbe:
             httpGet:
               path: /readyz
